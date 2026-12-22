@@ -76,3 +76,4 @@ npm audit --omit=dev
 
 The project also uses Wrangler's `--dry-run` bundle check and the Impeccable detector when validating UI changes.
 # newRgtSite
+# newRgtSite
